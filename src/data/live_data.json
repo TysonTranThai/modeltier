@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-11-29T23:26:37.770Z",
-  "durationMs": 477,
+  "syncedAt": "2026-11-30T04:51:35.939Z",
+  "durationMs": 273,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -20,6 +20,11 @@
     }
   ],
   "changelog": [
+    {
+      "date": "New language model evaluation · 29 Nov",
+      "slug": "midm-k-3-0-pro",
+      "modelName": "Mi:dm K 3.0 Pro"
+    },
     {
       "date": "New language model evaluation · 27 Nov",
       "slug": "quasar-1-2-358b",
@@ -94,11 +99,6 @@
       "date": "New language model evaluation · 17 Nov",
       "slug": "lfm3-vl-2b",
       "modelName": "LFM3-VL-2B"
-    },
-    {
-      "date": "New language model evaluation · 17 Nov",
-      "slug": "astra-for-law-6-2",
-      "modelName": "Astra for Law 6.2 (Max)"
     }
   ],
   "models": []
