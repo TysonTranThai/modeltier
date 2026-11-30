@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-11-30T04:51:35.939Z",
-  "durationMs": 273,
+  "syncedAt": "2026-11-30T17:39:09.903Z",
+  "durationMs": 440,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -20,6 +20,11 @@
     }
   ],
   "changelog": [
+    {
+      "date": "New language model evaluation · 30 Nov",
+      "slug": "step-5",
+      "modelName": "Step 5"
+    },
     {
       "date": "New language model evaluation · 29 Nov",
       "slug": "midm-k-3-0-pro",
@@ -94,11 +99,6 @@
       "date": "New language model evaluation · 17 Nov",
       "slug": "lfm3-1-7b",
       "modelName": "LFM3-1.7B"
-    },
-    {
-      "date": "New language model evaluation · 17 Nov",
-      "slug": "lfm3-vl-2b",
-      "modelName": "LFM3-VL-2B"
     }
   ],
   "models": []
