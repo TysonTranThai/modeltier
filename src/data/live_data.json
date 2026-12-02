@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-01T08:00:45.704Z",
-  "durationMs": 697,
+  "syncedAt": "2026-12-02T09:39:22.528Z",
+  "durationMs": 601,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -13,13 +13,18 @@
   },
   "articles": [
     {
-      "slug": "inkling-2-mini",
+      "slug": "artificial-analysis-safety-index",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/inkling-2-mini"
+      "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
     }
   ],
   "changelog": [
+    {
+      "date": "New article published · 1 Dec",
+      "slug": "amazon-ergo",
+      "modelName": "Amazon Ergo"
+    },
     {
       "date": "New language model evaluation · 30 Nov",
       "slug": "step-5",
@@ -89,16 +94,6 @@
       "date": "New language model evaluation · 17 Nov",
       "slug": "inkling",
       "modelName": "Inkling (High)"
-    },
-    {
-      "date": "New language model evaluation · 17 Nov",
-      "slug": "inkling-small",
-      "modelName": "Inkling Small (High)"
-    },
-    {
-      "date": "New language model evaluation · 17 Nov",
-      "slug": "lfm3-1-7b",
-      "modelName": "LFM3-1.7B"
     }
   ],
   "models": []
