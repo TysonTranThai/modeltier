@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-02T09:39:22.528Z",
-  "durationMs": 601,
+  "syncedAt": "2026-12-03T14:00:58.192Z",
+  "durationMs": 348,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -13,15 +13,25 @@
   },
   "articles": [
     {
-      "slug": "artificial-analysis-safety-index",
+      "slug": "openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
+      "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters"
     }
   ],
   "changelog": [
     {
-      "date": "New article published · 1 Dec",
+      "date": "New language model evaluation · 3 Dec",
+      "slug": "minicpm5-15b-a2-5b",
+      "modelName": "MiniCPM5-15B-A2.5B"
+    },
+    {
+      "date": "New language model evaluation · 3 Dec",
+      "slug": "tencent-hy4-flash",
+      "modelName": "Tencent Hy4 Flash"
+    },
+    {
+      "date": "New article published · 2 Dec",
       "slug": "amazon-ergo",
       "modelName": "Amazon Ergo"
     },
@@ -84,16 +94,6 @@
       "date": "New language model evaluation · 18 Nov",
       "slug": "k2-horizon-32b",
       "modelName": "K2 Horizon 32B"
-    },
-    {
-      "date": "New article published · 17 Nov",
-      "slug": "joyai-vl",
-      "modelName": "JoyAI-VL-Preview"
-    },
-    {
-      "date": "New language model evaluation · 17 Nov",
-      "slug": "inkling",
-      "modelName": "Inkling (High)"
     }
   ],
   "models": []
