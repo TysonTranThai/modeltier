@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-03T14:00:58.192Z",
-  "durationMs": 348,
+  "syncedAt": "2026-12-04T09:21:53.536Z",
+  "durationMs": 403,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -20,6 +20,16 @@
     }
   ],
   "changelog": [
+    {
+      "date": "New language model evaluation · 3 Dec",
+      "slug": "glm-5-4",
+      "modelName": "GLM-5.4 (Max)"
+    },
+    {
+      "date": "New language model evaluation · 3 Dec",
+      "slug": "qwen4-35b-a3b",
+      "modelName": "Qwen4 35B A3B (Xhigh)"
+    },
     {
       "date": "New language model evaluation · 3 Dec",
       "slug": "minicpm5-15b-a2-5b",
@@ -84,16 +94,6 @@
       "date": "New language model evaluation · 18 Nov",
       "slug": "gemini-4-neon",
       "modelName": "Gemini 4 Neon (High)"
-    },
-    {
-      "date": "New language model evaluation · 18 Nov",
-      "slug": "gemini-4-neon",
-      "modelName": "Gemini 4 Neon (Xhigh)"
-    },
-    {
-      "date": "New language model evaluation · 18 Nov",
-      "slug": "k2-horizon-32b",
-      "modelName": "K2 Horizon 32B"
     }
   ],
   "models": []
