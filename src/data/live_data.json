@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-04T09:21:53.536Z",
-  "durationMs": 403,
+  "syncedAt": "2026-12-04T20:00:19.288Z",
+  "durationMs": 700,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -20,6 +20,11 @@
     }
   ],
   "changelog": [
+    {
+      "date": "New language model evaluation · 4 Dec",
+      "slug": "minimax-m4",
+      "modelName": "MiniMax-M4"
+    },
     {
       "date": "New language model evaluation · 3 Dec",
       "slug": "glm-5-4",
@@ -89,11 +94,6 @@
       "date": "New language model evaluation · 18 Nov",
       "slug": "gemini-4-neon",
       "modelName": "Gemini 4 Neon (Medium)"
-    },
-    {
-      "date": "New language model evaluation · 18 Nov",
-      "slug": "gemini-4-neon",
-      "modelName": "Gemini 4 Neon (High)"
     }
   ],
   "models": []
