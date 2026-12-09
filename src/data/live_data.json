@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-09T02:59:33.333Z",
-  "durationMs": 318,
+  "syncedAt": "2026-12-09T19:33:56.960Z",
+  "durationMs": 287,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -13,13 +13,18 @@
   },
   "articles": [
     {
-      "slug": "muse-ember-1-1",
+      "slug": "nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/muse-ember-1-1"
+      "url": "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters"
     }
   ],
   "changelog": [
+    {
+      "date": "New article published · 9 Dec",
+      "slug": "nanbeige4-3-3b",
+      "modelName": "Nanbeige4.3-3B"
+    },
     {
       "date": "New article published · 8 Dec",
       "slug": "solar-mini-4-5",
@@ -89,11 +94,6 @@
       "date": "New language model evaluation · 27 Nov",
       "slug": "quasar-1-2-358b",
       "modelName": "Quasar 1.2 358B (Max, Based on GLM-5.3)"
-    },
-    {
-      "date": "New language model evaluation · 26 Nov",
-      "slug": "ernie-5-5-flash",
-      "modelName": "ERNIE 5.5 Flash Preview"
     }
   ],
   "models": []
