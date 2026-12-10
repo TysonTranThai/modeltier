@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-09T19:33:56.960Z",
-  "durationMs": 287,
+  "syncedAt": "2026-12-10T11:51:50.625Z",
+  "durationMs": 465,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -22,6 +22,26 @@
   "changelog": [
     {
       "date": "New article published · 9 Dec",
+      "slug": "minimax-m4",
+      "modelName": "MiniMax-M4 (Xhigh)"
+    },
+    {
+      "date": "New language model evaluation · 9 Dec",
+      "slug": "minimax-m4",
+      "modelName": "MiniMax-M4 (High)"
+    },
+    {
+      "date": "New language model evaluation · 9 Dec",
+      "slug": "minimax-m4",
+      "modelName": "MiniMax-M4 (Medium)"
+    },
+    {
+      "date": "New language model evaluation · 9 Dec",
+      "slug": "minimax-m4",
+      "modelName": "MiniMax-M4 (Low)"
+    },
+    {
+      "date": "New language model evaluation · 9 Dec",
       "slug": "nanbeige4-3-3b",
       "modelName": "Nanbeige4.3-3B"
     },
@@ -74,26 +94,6 @@
       "date": "New language model evaluation · 3 Dec",
       "slug": "tencent-hy4-flash",
       "modelName": "Tencent Hy4 Flash"
-    },
-    {
-      "date": "New article published · 2 Dec",
-      "slug": "amazon-ergo",
-      "modelName": "Amazon Ergo"
-    },
-    {
-      "date": "New language model evaluation · 30 Nov",
-      "slug": "step-5",
-      "modelName": "Step 5"
-    },
-    {
-      "date": "New language model evaluation · 29 Nov",
-      "slug": "midm-k-3-0-pro",
-      "modelName": "Mi:dm K 3.0 Pro"
-    },
-    {
-      "date": "New language model evaluation · 27 Nov",
-      "slug": "quasar-1-2-358b",
-      "modelName": "Quasar 1.2 358B (Max, Based on GLM-5.3)"
     }
   ],
   "models": []
