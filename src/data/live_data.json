@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-11T04:55:55.501Z",
-  "durationMs": 319,
+  "syncedAt": "2026-12-11T22:34:57.804Z",
+  "durationMs": 354,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -13,15 +13,65 @@
   },
   "articles": [
     {
-      "slug": "artificial-analysis-diarization-index",
+      "slug": "beam-2-0-pre-rl-checkpoint",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/artificial-analysis-diarization-index"
+      "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint"
     }
   ],
   "changelog": [
     {
+      "date": "New article published · 11 Dec",
+      "slug": "reflection-beam-2-0-pre-rl-checkpoint",
+      "modelName": "Beam 2.0 (Pre-RL Checkpoint)"
+    },
+    {
+      "date": "New language model evaluation · 11 Dec",
+      "slug": "gpt-6-3-astra",
+      "modelName": "GPT-6.3 Astra (Max)"
+    },
+    {
+      "date": "New language model evaluation · 11 Dec",
+      "slug": "gpt-6-3-astra",
+      "modelName": "GPT-6.3 Astra (Low)"
+    },
+    {
+      "date": "New language model evaluation · 11 Dec",
+      "slug": "gpt-6-3-astra",
+      "modelName": "GPT-6.3 Astra (Medium)"
+    },
+    {
+      "date": "New language model evaluation · 11 Dec",
+      "slug": "gpt-6-3-astra",
+      "modelName": "GPT-6.3 Astra (High)"
+    },
+    {
+      "date": "New language model evaluation · 11 Dec",
+      "slug": "gpt-6-3-astra",
+      "modelName": "GPT-6.3 Astra (Xhigh)"
+    },
+    {
+      "date": "New language model evaluation · 11 Dec",
+      "slug": "gpt-6-3-astra",
+      "modelName": "GPT-6.3 Astra (Persistent)"
+    },
+    {
       "date": "New article published · 10 Dec",
+      "slug": "qwen4-35b-a3b",
+      "modelName": "Qwen4 35B A3B (Non-reasoning)"
+    },
+    {
+      "date": "New language model evaluation · 10 Dec",
+      "slug": "qwen4-35b-a3b",
+      "modelName": "Qwen4 35B A3B (Low)"
+    },
+    {
+      "date": "New language model evaluation · 10 Dec",
+      "slug": "qwen4-35b-a3b",
+      "modelName": "Qwen4 35B A3B (High)"
+    },
+    {
+      "date": "New language model evaluation · 10 Dec",
       "slug": "mai-code-2-1",
       "modelName": "MAI Code 2.1 (Max)"
     },
@@ -44,56 +94,6 @@
       "date": "New language model evaluation · 9 Dec",
       "slug": "minimax-m4",
       "modelName": "MiniMax-M4 (Low)"
-    },
-    {
-      "date": "New language model evaluation · 9 Dec",
-      "slug": "nanbeige4-3-3b",
-      "modelName": "Nanbeige4.3-3B"
-    },
-    {
-      "date": "New article published · 8 Dec",
-      "slug": "solar-mini-4-5",
-      "modelName": "Solar Mini 4.5"
-    },
-    {
-      "date": "New language model evaluation · 8 Dec",
-      "slug": "muse-ember-1-1",
-      "modelName": "Muse Ember 1.1 (Max)"
-    },
-    {
-      "date": "New article published · 7 Dec",
-      "slug": "glm-5-4",
-      "modelName": "GLM-5.4 (High)"
-    },
-    {
-      "date": "New language model evaluation · 7 Dec",
-      "slug": "glm-5-4",
-      "modelName": "GLM-5.4 (Low)"
-    },
-    {
-      "date": "New language model evaluation · 5 Dec",
-      "slug": "ling-3-2-flash",
-      "modelName": "Ling 3.2 Flash"
-    },
-    {
-      "date": "New language model evaluation · 4 Dec",
-      "slug": "minimax-m4",
-      "modelName": "MiniMax-M4 (Max)"
-    },
-    {
-      "date": "New language model evaluation · 3 Dec",
-      "slug": "glm-5-4",
-      "modelName": "GLM-5.4 (Max)"
-    },
-    {
-      "date": "New language model evaluation · 3 Dec",
-      "slug": "qwen4-35b-a3b",
-      "modelName": "Qwen4 35B A3B (Xhigh)"
-    },
-    {
-      "date": "New language model evaluation · 3 Dec",
-      "slug": "minicpm5-15b-a2-5b",
-      "modelName": "MiniCPM5-15B-A2.5B"
     }
   ],
   "models": []
