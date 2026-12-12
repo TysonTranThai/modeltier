@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-11T22:34:57.804Z",
-  "durationMs": 354,
+  "syncedAt": "2026-12-12T12:45:21.757Z",
+  "durationMs": 521,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -22,6 +22,11 @@
   "changelog": [
     {
       "date": "New article published · 11 Dec",
+      "slug": "nex-n3-flash-preview",
+      "modelName": "Nex N3-Flash-Preview (max)"
+    },
+    {
+      "date": "New language model evaluation · 11 Dec",
       "slug": "reflection-beam-2-0-pre-rl-checkpoint",
       "modelName": "Beam 2.0 (Pre-RL Checkpoint)"
     },
@@ -89,11 +94,6 @@
       "date": "New language model evaluation · 9 Dec",
       "slug": "minimax-m4",
       "modelName": "MiniMax-M4 (Medium)"
-    },
-    {
-      "date": "New language model evaluation · 9 Dec",
-      "slug": "minimax-m4",
-      "modelName": "MiniMax-M4 (Low)"
     }
   ],
   "models": []
