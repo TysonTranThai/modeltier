@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-14T23:45:02.384Z",
-  "durationMs": 278,
+  "syncedAt": "2026-12-15T17:21:55.451Z",
+  "durationMs": 299,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -13,13 +13,18 @@
   },
   "articles": [
     {
-      "slug": "beam-2-0-pre-rl-checkpoint",
+      "slug": "nvidia-nemotron-3-5-decision",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint"
+      "url": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision"
     }
   ],
   "changelog": [
+    {
+      "date": "New article published · 15 Dec",
+      "slug": "deepseek-v4-1-flash",
+      "modelName": "DeepSeek V4.1 Flash 1214 (Max)"
+    },
     {
       "date": "New article published · 11 Dec",
       "slug": "nex-n3-flash-preview",
@@ -84,16 +89,6 @@
       "date": "New article published · 9 Dec",
       "slug": "minimax-m4",
       "modelName": "MiniMax-M4 (Xhigh)"
-    },
-    {
-      "date": "New language model evaluation · 9 Dec",
-      "slug": "minimax-m4",
-      "modelName": "MiniMax-M4 (High)"
-    },
-    {
-      "date": "New language model evaluation · 9 Dec",
-      "slug": "minimax-m4",
-      "modelName": "MiniMax-M4 (Medium)"
     }
   ],
   "models": []
