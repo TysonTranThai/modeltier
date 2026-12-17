@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-17T12:00:44.103Z",
-  "durationMs": 321,
+  "syncedAt": "2026-12-17T17:44:01.265Z",
+  "durationMs": 392,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -13,15 +13,15 @@
   },
   "articles": [
     {
-      "slug": "nvidia-nemotron-3-5-decision",
+      "slug": "salesforce-koa-decisions-preview",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision"
+      "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"
     }
   ],
   "changelog": [
     {
-      "date": "New article published · 15 Dec",
+      "date": "New article published · 17 Dec",
       "slug": "deepseek-v4-1-flash",
       "modelName": "DeepSeek V4.1 Flash 1214 (Max)"
     },
