@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-17T17:44:01.265Z",
-  "durationMs": 392,
+  "syncedAt": "2026-12-17T21:35:52.746Z",
+  "durationMs": 288,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -13,15 +13,25 @@
   },
   "articles": [
     {
-      "slug": "salesforce-koa-decisions-preview",
+      "slug": "perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"
+      "url": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index"
     }
   ],
   "changelog": [
     {
       "date": "New article published · 17 Dec",
+      "slug": "mistral-5-0-flash",
+      "modelName": "Mistral 5 Flash (Max)"
+    },
+    {
+      "date": "New language model evaluation · 17 Dec",
+      "slug": "mistral-5-0-nano",
+      "modelName": "Mistral 5 Nano (Max)"
+    },
+    {
+      "date": "New article published · 15 Dec",
       "slug": "deepseek-v4-1-flash",
       "modelName": "DeepSeek V4.1 Flash 1214 (Max)"
     },
@@ -69,21 +79,6 @@
       "date": "New article published · 10 Dec",
       "slug": "qwen4-35b-a3b",
       "modelName": "Qwen4 35B A3B (Non-reasoning)"
-    },
-    {
-      "date": "New language model evaluation · 10 Dec",
-      "slug": "qwen4-35b-a3b",
-      "modelName": "Qwen4 35B A3B (Low)"
-    },
-    {
-      "date": "New language model evaluation · 10 Dec",
-      "slug": "qwen4-35b-a3b",
-      "modelName": "Qwen4 35B A3B (High)"
-    },
-    {
-      "date": "New language model evaluation · 10 Dec",
-      "slug": "mai-code-2-1",
-      "modelName": "MAI Code 2.1 (Max)"
     }
   ],
   "models": []
