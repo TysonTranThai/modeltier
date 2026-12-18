@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-18T02:58:48.471Z",
-  "durationMs": 639,
+  "syncedAt": "2026-12-18T11:43:01.563Z",
+  "durationMs": 648,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -28,6 +28,16 @@
   "changelog": [
     {
       "date": "New article published · 17 Dec",
+      "slug": "kimi-k3-1-pro",
+      "modelName": "Kimi K3.1 Pro (High)"
+    },
+    {
+      "date": "New language model evaluation · 17 Dec",
+      "slug": "deepseek-v4-1-flash",
+      "modelName": "DeepSeek V4.1 Flash 1214 (High)"
+    },
+    {
+      "date": "New language model evaluation · 17 Dec",
       "slug": "inkling-interaction",
       "modelName": "Inkling Interaction"
     },
@@ -75,16 +85,6 @@
       "date": "New language model evaluation · 11 Dec",
       "slug": "gpt-6-3-astra",
       "modelName": "GPT-6.3 Astra (High)"
-    },
-    {
-      "date": "New language model evaluation · 11 Dec",
-      "slug": "gpt-6-3-astra",
-      "modelName": "GPT-6.3 Astra (Xhigh)"
-    },
-    {
-      "date": "New language model evaluation · 11 Dec",
-      "slug": "gpt-6-3-astra",
-      "modelName": "GPT-6.3 Astra (Persistent)"
     }
   ],
   "models": []
