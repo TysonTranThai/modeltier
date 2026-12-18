@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-18T17:00:46.554Z",
-  "durationMs": 474,
+  "syncedAt": "2026-12-18T21:24:23.250Z",
+  "durationMs": 589,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -19,15 +19,40 @@
       "url": "https://artificialanalysis.ai/articles/optima-cli"
     },
     {
-      "slug": "optima-cli",
+      "slug": "gemini-helium",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/optima-cli"
+      "url": "https://artificialanalysis.ai/articles/gemini-helium"
     }
   ],
   "changelog": [
     {
-      "date": "Methodology updated · 18 Dec",
+      "date": "New article published · 18 Dec",
+      "slug": "gemini-helium",
+      "modelName": "Gemini Helium (Xhigh)"
+    },
+    {
+      "date": "New language model evaluation · 18 Dec",
+      "slug": "gemini-helium",
+      "modelName": "Gemini Helium (High)"
+    },
+    {
+      "date": "New language model evaluation · 18 Dec",
+      "slug": "gemini-helium",
+      "modelName": "Gemini Helium (Minimal)"
+    },
+    {
+      "date": "New language model evaluation · 18 Dec",
+      "slug": "gemini-helium",
+      "modelName": "Gemini Helium (Low)"
+    },
+    {
+      "date": "New language model evaluation · 18 Dec",
+      "slug": "gemini-helium",
+      "modelName": "Gemini Helium (Medium)"
+    },
+    {
+      "date": "New article published · 17 Dec",
       "slug": "kimi-k3-1-pro",
       "modelName": "Kimi K3.1 Pro (High)"
     },
@@ -55,31 +80,6 @@
       "date": "New article published · 15 Dec",
       "slug": "deepseek-v4-1-flash",
       "modelName": "DeepSeek V4.1 Flash 1214 (Max)"
-    },
-    {
-      "date": "New Speech to Text model · 15 Dec",
-      "slug": "nex-n3-flash-preview",
-      "modelName": "Nex N3-Flash-Preview (max)"
-    },
-    {
-      "date": "New language model evaluation · 11 Dec",
-      "slug": "reflection-beam-2-0-pre-rl-checkpoint",
-      "modelName": "Beam 2.0 (Pre-RL Checkpoint)"
-    },
-    {
-      "date": "New language model evaluation · 11 Dec",
-      "slug": "gpt-6-3-astra",
-      "modelName": "GPT-6.3 Astra (Max)"
-    },
-    {
-      "date": "New language model evaluation · 11 Dec",
-      "slug": "gpt-6-3-astra",
-      "modelName": "GPT-6.3 Astra (Low)"
-    },
-    {
-      "date": "New language model evaluation · 11 Dec",
-      "slug": "gpt-6-3-astra",
-      "modelName": "GPT-6.3 Astra (Medium)"
     }
   ],
   "models": []
