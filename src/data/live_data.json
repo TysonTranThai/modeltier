@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-18T11:43:01.563Z",
-  "durationMs": 648,
+  "syncedAt": "2026-12-18T17:00:46.554Z",
+  "durationMs": 474,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -27,7 +27,7 @@
   ],
   "changelog": [
     {
-      "date": "New article published · 17 Dec",
+      "date": "Methodology updated · 18 Dec",
       "slug": "kimi-k3-1-pro",
       "modelName": "Kimi K3.1 Pro (High)"
     },
@@ -80,11 +80,6 @@
       "date": "New language model evaluation · 11 Dec",
       "slug": "gpt-6-3-astra",
       "modelName": "GPT-6.3 Astra (Medium)"
-    },
-    {
-      "date": "New language model evaluation · 11 Dec",
-      "slug": "gpt-6-3-astra",
-      "modelName": "GPT-6.3 Astra (High)"
     }
   ],
   "models": []
