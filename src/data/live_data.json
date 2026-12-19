@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-18T21:24:23.250Z",
-  "durationMs": 589,
+  "syncedAt": "2026-12-19T03:00:09.189Z",
+  "durationMs": 639,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -19,15 +19,20 @@
       "url": "https://artificialanalysis.ai/articles/optima-cli"
     },
     {
-      "slug": "gemini-helium",
+      "slug": "meta-muse-glimmer-1-5",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/gemini-helium"
+      "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"
     }
   ],
   "changelog": [
     {
       "date": "New article published · 18 Dec",
+      "slug": "muse-glimmer-1-5",
+      "modelName": "Muse Glimmer 1.5 (Xhigh)"
+    },
+    {
+      "date": "New language model evaluation · 18 Dec",
       "slug": "gemini-helium",
       "modelName": "Gemini Helium (Xhigh)"
     },
@@ -75,11 +80,6 @@
       "date": "New language model evaluation · 17 Dec",
       "slug": "mistral-5-0-nano",
       "modelName": "Mistral 5 Nano (Max)"
-    },
-    {
-      "date": "New article published · 15 Dec",
-      "slug": "deepseek-v4-1-flash",
-      "modelName": "DeepSeek V4.1 Flash 1214 (Max)"
     }
   ],
   "models": []
