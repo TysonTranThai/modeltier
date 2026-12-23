@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-22T22:35:51.395Z",
-  "durationMs": 641,
+  "syncedAt": "2026-12-23T03:52:49.202Z",
+  "durationMs": 170,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -30,11 +30,6 @@
       "date": "New article published · 21 Dec",
       "slug": "kimi-k3-2-flash",
       "modelName": "Kimi K3.2 Flash (Max)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "gpt-6-3-astra-default-system-prompt",
-      "modelName": "GPT-6.3 Astra (Max, Default System Prompt)"
     },
     {
       "date": "New language model evaluation · 21 Dec",
