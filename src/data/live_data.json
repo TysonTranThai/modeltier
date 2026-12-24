@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-24T12:54:25.081Z",
-  "durationMs": 420,
+  "syncedAt": "2026-12-24T22:18:12.635Z",
+  "durationMs": 292,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -19,13 +19,18 @@
       "url": "https://artificialanalysis.ai/articles/optima-cli"
     },
     {
-      "slug": "claude-opus-5-6-and-sonnet-5-6",
+      "slug": "deeprsi-v1-1",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+      "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
     }
   ],
   "changelog": [
+    {
+      "date": "New article published · 24 Dec",
+      "slug": "dfs-flash1",
+      "modelName": "dfs-flash1"
+    },
     {
       "date": "Methodology updated · 23 Dec",
       "slug": "kimi-k3-2-flash",
