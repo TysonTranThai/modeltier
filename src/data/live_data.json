@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-23T22:22:44.342Z",
-  "durationMs": 360,
+  "syncedAt": "2026-12-24T03:56:01.874Z",
+  "durationMs": 562,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -27,7 +27,7 @@
   ],
   "changelog": [
     {
-      "date": "New article published · 21 Dec",
+      "date": "Methodology updated · 23 Dec",
       "slug": "kimi-k3-2-flash",
       "modelName": "Kimi K3.2 Flash (Max)"
     },
