@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-25T12:46:11.654Z",
-  "durationMs": 306,
+  "syncedAt": "2026-12-25T22:16:35.574Z",
+  "durationMs": 437,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -26,6 +26,11 @@
     }
   ],
   "changelog": [
+    {
+      "date": "New language model evaluation · 25 Dec",
+      "slug": "ling-3-3-flash",
+      "modelName": "Ling 3.3 Flash"
+    },
     {
       "date": "New article published · 24 Dec",
       "slug": "dfs-flash1",
@@ -95,11 +100,6 @@
       "date": "New language model evaluation · 21 Dec",
       "slug": "claude-opus-5-6",
       "modelName": "Claude Opus 5.6 (Low, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "subq-savant-1-5",
-      "modelName": "SubQ Savant 1.5"
     }
   ],
   "models": []
