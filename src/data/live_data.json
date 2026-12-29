@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-28T14:59:46.663Z",
-  "durationMs": 306,
+  "syncedAt": "2026-12-29T01:20:52.666Z",
+  "durationMs": 584,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -26,6 +26,36 @@
     }
   ],
   "changelog": [
+    {
+      "date": "New language model evaluation · 28 Dec",
+      "slug": "kimi-k3-2-flash",
+      "modelName": "Kimi K3.2 Flash (Low)"
+    },
+    {
+      "date": "New language model evaluation · 28 Dec",
+      "slug": "kimi-k3-2-flash",
+      "modelName": "Kimi K3.2 Flash (Medium)"
+    },
+    {
+      "date": "New language model evaluation · 28 Dec",
+      "slug": "kimi-k3-2-flash",
+      "modelName": "Kimi K3.2 Flash (High)"
+    },
+    {
+      "date": "New language model evaluation · 28 Dec",
+      "slug": "kimi-k3-2-flash",
+      "modelName": "Kimi K3.2 Flash (Xhigh)"
+    },
+    {
+      "date": "New language model evaluation · 28 Dec",
+      "slug": "deepseek-v4-1-flash",
+      "modelName": "DeepSeek V4.1 Flash 1214 (Non-reasoning)"
+    },
+    {
+      "date": "New language model evaluation · 28 Dec",
+      "slug": "deepseek-v4-1-flash",
+      "modelName": "DeepSeek V4.1 Flash 1214 (Low)"
+    },
     {
       "date": "New language model evaluation · 25 Dec",
       "slug": "ling-3-3-flash",
@@ -70,36 +100,6 @@
       "date": "New language model evaluation · 21 Dec",
       "slug": "claude-sonnet-5-6",
       "modelName": "Claude Sonnet 5.6 (Xhigh, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-sonnet-5-6",
-      "modelName": "Claude Sonnet 5.6 (Low, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-sonnet-5-6",
-      "modelName": "Claude Sonnet 5.6 (High, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-opus-5-6",
-      "modelName": "Claude Opus 5.6 (Medium, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-sonnet-5-6",
-      "modelName": "Claude Sonnet 5.6 (Max, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-sonnet-5-6",
-      "modelName": "Claude Sonnet 5.6 (Medium, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-opus-5-6",
-      "modelName": "Claude Opus 5.6 (Low, Default Fallback)"
     }
   ],
   "models": []
