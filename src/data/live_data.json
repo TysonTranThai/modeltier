@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-31T04:06:09.538Z",
-  "durationMs": 421,
+  "syncedAt": "2026-12-31T13:37:09.605Z",
+  "durationMs": 337,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -32,7 +32,7 @@
       "modelName": "Xing4.1-flash"
     },
     {
-      "date": "New language model evaluation · 28 Dec",
+      "date": "New Speech to Text model · 30 Dec",
       "slug": "kimi-k3-2-flash",
       "modelName": "Kimi K3.2 Flash (Low)"
     },
@@ -90,16 +90,6 @@
       "date": "New language model evaluation · 21 Dec",
       "slug": "claude-opus-5-6",
       "modelName": "Claude Opus 5.6 (Max, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-opus-5-6",
-      "modelName": "Claude Opus 5.6 (Xhigh, Default Fallback)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-opus-5-6",
-      "modelName": "Claude Opus 5.6 (High, Default Fallback)"
     }
   ],
   "models": []
