@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-31T13:37:09.605Z",
-  "durationMs": 337,
+  "syncedAt": "2026-12-31T22:55:18.387Z",
+  "durationMs": 298,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -19,13 +19,33 @@
       "url": "https://artificialanalysis.ai/articles/optima-cli"
     },
     {
-      "slug": "deeprsi-v1-1",
+      "slug": "grok-5",
       "title": "Intelligence, speed, and cost of leading language models, based on our independent evaluations",
       "summary": "Explore",
-      "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+      "url": "https://artificialanalysis.ai/articles/grok-5"
     }
   ],
   "changelog": [
+    {
+      "date": "New article published · 31 Dec",
+      "slug": "grok-5",
+      "modelName": "Grok 5 (Low)"
+    },
+    {
+      "date": "New language model evaluation · 31 Dec",
+      "slug": "grok-5",
+      "modelName": "Grok 5 (Medium)"
+    },
+    {
+      "date": "New language model evaluation · 31 Dec",
+      "slug": "grok-5",
+      "modelName": "Grok 5 (High)"
+    },
+    {
+      "date": "New language model evaluation · 31 Dec",
+      "slug": "grok-5",
+      "modelName": "Grok 5 (Max)"
+    },
     {
       "date": "New language model evaluation · 30 Dec",
       "slug": "xing4-1-flash",
@@ -70,26 +90,6 @@
       "date": "New article published · 24 Dec",
       "slug": "dfs-flash1",
       "modelName": "dfs-flash1"
-    },
-    {
-      "date": "Methodology updated · 23 Dec",
-      "slug": "kimi-k3-2-flash",
-      "modelName": "Kimi K3.2 Flash (Max)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "muse-ember-1-1",
-      "modelName": "Muse Ember 1.1 (High)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "muse-ember-1-1",
-      "modelName": "Muse Ember 1.1 (Xhigh)"
-    },
-    {
-      "date": "New language model evaluation · 21 Dec",
-      "slug": "claude-opus-5-6",
-      "modelName": "Claude Opus 5.6 (Max, Default Fallback)"
     }
   ],
   "models": []
