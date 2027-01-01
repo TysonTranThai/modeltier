@@ -1,7 +1,7 @@
 {
   "source": "https://artificialanalysis.ai",
-  "syncedAt": "2026-12-31T22:55:18.387Z",
-  "durationMs": 298,
+  "syncedAt": "2027-01-01T04:24:12.116Z",
+  "durationMs": 420,
   "totalModels": 0,
   "highlights": {
     "intelligence": [],
@@ -49,7 +49,7 @@
     {
       "date": "New language model evaluation · 30 Dec",
       "slug": "xing4-1-flash",
-      "modelName": "Xing4.1-flash"
+      "modelName": "Xing4.1-Flash"
     },
     {
       "date": "New Speech to Text model · 30 Dec",
